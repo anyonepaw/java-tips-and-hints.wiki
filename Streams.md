@@ -13,3 +13,5 @@ Solution:
                 .filter(s -> !(StringUtils.isEmpty(s.getT().getTid())))
                 .filter(s -> s.getT().getTid().equals(template)).count();
     }
+
+https://stackoverflow.com/questions/39654338/java-stream-filter-null-pointer-issue
